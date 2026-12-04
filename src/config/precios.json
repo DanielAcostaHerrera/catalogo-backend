@@ -1,6 +1,6 @@
 {
     "juegos": {
-        "online": 1200,
+        "online": 1500,
         "rangos": [    
             {
                 "minGB": 0,
@@ -26,11 +26,21 @@
                 "minGB": 60,
                 "maxGB": 100,
                 "precio": 1000
-            }
+            },
+            {
+                "minGB": 100,
+                "maxGB": 140,
+                "precio": 1200
+            },
+            {
+                "minGB": 140,
+                "maxGB": 180,
+                "precio": 1500
+            }        
         ],
         "default": {
-            "minGB": 100,
-            "precio": 1200
+            "minGB": 180,
+            "precio": 2000
         }
     },
     "series": {
